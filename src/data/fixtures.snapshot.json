@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-01T00:29:56.973Z",
+  "generatedAt": "2026-12-01T16:28:34.336Z",
   "siteTimezone": "America/Fortaleza",
   "displayTimezonePolicy": "league-local",
   "leagues": {
@@ -656,7 +656,8 @@
             "id": "401879219",
             "sourceAgreement": false,
             "timeConfirmed": false,
-            "kickoffUtc": "2026-12-02T19:30Z"
+            "kickoffUtc": "2026-12-02T19:30Z",
+            "espnEventId": "401879219"
           },
           {
             "round": 13,
@@ -671,7 +672,8 @@
             "id": "401879220",
             "sourceAgreement": false,
             "timeConfirmed": false,
-            "kickoffUtc": "2026-12-02T19:30Z"
+            "kickoffUtc": "2026-12-02T19:30Z",
+            "espnEventId": "401879220"
           },
           {
             "round": 13,
@@ -686,7 +688,8 @@
             "id": "401879222",
             "sourceAgreement": false,
             "timeConfirmed": false,
-            "kickoffUtc": "2026-12-02T19:30Z"
+            "kickoffUtc": "2026-12-02T19:30Z",
+            "espnEventId": "401879222"
           },
           {
             "round": 13,
@@ -701,7 +704,8 @@
             "id": "401878751",
             "sourceAgreement": false,
             "timeConfirmed": false,
-            "kickoffUtc": "2026-12-02T20:15Z"
+            "kickoffUtc": "2026-12-02T20:15Z",
+            "espnEventId": "401878751"
           },
           {
             "round": 13,
@@ -716,7 +720,8 @@
             "id": "401878750",
             "sourceAgreement": false,
             "timeConfirmed": false,
-            "kickoffUtc": "2026-12-02T20:15Z"
+            "kickoffUtc": "2026-12-02T20:15Z",
+            "espnEventId": "401878750"
           },
           {
             "round": 13,
@@ -731,7 +736,8 @@
             "id": "401879221",
             "sourceAgreement": false,
             "timeConfirmed": true,
-            "kickoffUtc": "2026-12-01T20:00Z"
+            "kickoffUtc": "2026-12-01T20:00Z",
+            "espnEventId": "401879221"
           },
           {
             "round": 13,
@@ -746,7 +752,8 @@
             "id": "401879218",
             "sourceAgreement": false,
             "timeConfirmed": false,
-            "kickoffUtc": "2026-12-02T19:30Z"
+            "kickoffUtc": "2026-12-02T19:30Z",
+            "espnEventId": "401879218"
           },
           {
             "round": 13,
@@ -761,7 +768,8 @@
             "id": "401879217",
             "sourceAgreement": false,
             "timeConfirmed": false,
-            "kickoffUtc": "2026-12-02T20:15Z"
+            "kickoffUtc": "2026-12-02T20:15Z",
+            "espnEventId": "401879217"
           },
           {
             "round": 13,
@@ -776,7 +784,8 @@
             "id": "401879223",
             "sourceAgreement": false,
             "timeConfirmed": false,
-            "kickoffUtc": "2026-12-02T20:15Z"
+            "kickoffUtc": "2026-12-02T20:15Z",
+            "espnEventId": "401879223"
           }
         ]
       },
@@ -17141,12 +17150,12 @@
   "predictionIds": {},
   "leagueUpdatedAt": {
     "premier-league": "2026-12-01T00:29:56.973Z",
-    "la-liga": "2026-12-01T00:29:56.973Z",
-    "bundesliga": "2026-12-01T00:29:56.973Z",
-    "serie-a": "2026-12-01T00:29:56.973Z",
-    "liga-portugal": "2026-12-01T00:29:56.973Z",
-    "ligue-1": "2026-12-01T00:29:56.973Z",
-    "eredivisie": "2026-12-01T00:29:56.973Z",
+    "la-liga": "2026-12-01T16:28:34.336Z",
+    "bundesliga": "2026-12-01T16:28:34.336Z",
+    "serie-a": "2026-12-01T16:28:34.336Z",
+    "liga-portugal": "2026-12-01T16:28:34.336Z",
+    "ligue-1": "2026-12-01T16:28:34.336Z",
+    "eredivisie": "2026-12-01T16:28:34.336Z",
     "brasileirao-serie-a": "2026-09-09T11:26:01-03:00"
   },
   "manualFixtures": {
