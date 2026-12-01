@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-30T11:54:45.233Z",
+  "generatedAt": "2026-12-01T00:29:56.973Z",
   "siteTimezone": "America/Fortaleza",
   "displayTimezonePolicy": "league-local",
   "leagues": {
@@ -3656,15 +3656,14 @@
             "time": "21:00",
             "homeTeam": "Espanyol",
             "awayTeam": "Getafe",
-            "homeScore": null,
-            "awayScore": null,
-            "status": "rescheduled",
+            "homeScore": 0,
+            "awayScore": 0,
+            "status": "completed",
             "dataSource": "espn",
             "id": "401882792",
             "sourceAgreement": false,
             "timeConfirmed": true,
-            "kickoffUtc": "2026-11-30T20:00Z",
-            "espnEventId": "401882792"
+            "kickoffUtc": "2026-11-30T20:00Z"
           },
           {
             "round": 14,
@@ -4043,18 +4042,18 @@
         "games": [
           {
             "round": 17,
-            "date": "2026-12-20",
-            "time": "TBD",
+            "date": "2026-12-21",
+            "time": "21:00",
             "homeTeam": "Athletic Club",
             "awayTeam": "Real Betis",
             "homeScore": null,
             "awayScore": null,
-            "status": "scheduled",
+            "status": "rescheduled",
             "dataSource": "espn",
             "id": "401882765",
             "sourceAgreement": false,
-            "timeConfirmed": false,
-            "kickoffUtc": "2026-12-20T20:00Z"
+            "timeConfirmed": true,
+            "kickoffUtc": "2026-12-21T20:00Z"
           },
           {
             "round": 17,
@@ -4084,52 +4083,52 @@
             "id": "401882766",
             "sourceAgreement": false,
             "timeConfirmed": false,
-            "kickoffUtc": "2026-12-20T20:00Z"
+            "kickoffUtc": "2026-12-20T17:30Z"
           },
           {
             "round": 17,
-            "date": "2026-12-20",
-            "time": "TBD",
+            "date": "2026-12-19",
+            "time": "16:15",
             "homeTeam": "Valencia",
             "awayTeam": "Espanyol",
             "homeScore": null,
             "awayScore": null,
-            "status": "scheduled",
+            "status": "rescheduled",
             "dataSource": "espn",
             "id": "401882757",
             "sourceAgreement": false,
-            "timeConfirmed": false,
-            "kickoffUtc": "2026-12-20T20:00Z"
+            "timeConfirmed": true,
+            "kickoffUtc": "2026-12-19T15:15Z"
           },
           {
             "round": 17,
-            "date": "2026-12-20",
-            "time": "TBD",
+            "date": "2026-12-19",
+            "time": "18:30",
             "homeTeam": "Osasuna",
             "awayTeam": "Villarreal",
             "homeScore": null,
             "awayScore": null,
-            "status": "scheduled",
+            "status": "rescheduled",
             "dataSource": "espn",
             "id": "401882760",
             "sourceAgreement": false,
-            "timeConfirmed": false,
-            "kickoffUtc": "2026-12-20T20:00Z"
+            "timeConfirmed": true,
+            "kickoffUtc": "2026-12-19T17:30Z"
           },
           {
             "round": 17,
-            "date": "2026-12-20",
-            "time": "TBD",
+            "date": "2026-12-19",
+            "time": "21:00",
             "homeTeam": "Barcelona",
             "awayTeam": "Real Sociedad",
             "homeScore": null,
             "awayScore": null,
-            "status": "scheduled",
+            "status": "rescheduled",
             "dataSource": "espn",
             "id": "401882762",
             "sourceAgreement": false,
-            "timeConfirmed": false,
-            "kickoffUtc": "2026-12-20T20:00Z"
+            "timeConfirmed": true,
+            "kickoffUtc": "2026-12-19T20:00Z"
           },
           {
             "round": 17,
@@ -4144,7 +4143,7 @@
             "id": "401882764",
             "sourceAgreement": false,
             "timeConfirmed": false,
-            "kickoffUtc": "2026-12-20T20:00Z"
+            "kickoffUtc": "2026-12-20T15:15Z"
           },
           {
             "round": 17,
@@ -4159,7 +4158,7 @@
             "id": "401882759",
             "sourceAgreement": false,
             "timeConfirmed": false,
-            "kickoffUtc": "2026-12-20T20:00Z"
+            "kickoffUtc": "2026-12-20T13:00Z"
           },
           {
             "round": 17,
@@ -4178,18 +4177,18 @@
           },
           {
             "round": 17,
-            "date": "2026-12-20",
-            "time": "TBD",
+            "date": "2026-12-19",
+            "time": "14:00",
             "homeTeam": "Sevilla",
             "awayTeam": "Racing Santander",
             "homeScore": null,
             "awayScore": null,
-            "status": "scheduled",
+            "status": "rescheduled",
             "dataSource": "espn",
             "id": "401882758",
             "sourceAgreement": false,
-            "timeConfirmed": false,
-            "kickoffUtc": "2026-12-20T20:00Z"
+            "timeConfirmed": true,
+            "kickoffUtc": "2026-12-19T13:00Z"
           }
         ]
       },
@@ -8321,15 +8320,14 @@
             "time": "20:45",
             "homeTeam": "Cagliari",
             "awayTeam": "AC Milan",
-            "homeScore": null,
-            "awayScore": null,
-            "status": "rescheduled",
+            "homeScore": 0,
+            "awayScore": 1,
+            "status": "completed",
             "dataSource": "espn",
             "id": "401875019",
             "sourceAgreement": false,
             "timeConfirmed": true,
-            "kickoffUtc": "2026-11-30T19:45Z",
-            "espnEventId": "401875019"
+            "kickoffUtc": "2026-11-30T19:45Z"
           },
           {
             "round": 13,
@@ -8412,15 +8410,14 @@
             "time": "18:30",
             "homeTeam": "Lecce",
             "awayTeam": "Atalanta",
-            "homeScore": null,
-            "awayScore": null,
-            "status": "rescheduled",
+            "homeScore": 1,
+            "awayScore": 2,
+            "status": "completed",
             "dataSource": "espn",
             "id": "401875095",
             "sourceAgreement": false,
             "timeConfirmed": true,
-            "kickoffUtc": "2026-11-30T17:30Z",
-            "espnEventId": "401875095"
+            "kickoffUtc": "2026-11-30T17:30Z"
           },
           {
             "round": 13,
@@ -10865,15 +10862,14 @@
             "time": "20:15",
             "homeTeam": "Casa Pia",
             "awayTeam": "Braga",
-            "homeScore": null,
-            "awayScore": null,
-            "status": "rescheduled",
+            "homeScore": 1,
+            "awayScore": 1,
+            "status": "completed",
             "dataSource": "espn",
             "id": "401885391",
             "sourceAgreement": true,
             "timeConfirmed": true,
-            "kickoffUtc": "2026-11-30T20:15Z",
-            "espnEventId": "401885391"
+            "kickoffUtc": "2026-11-30T20:15Z"
           },
           {
             "round": 12,
@@ -10881,15 +10877,14 @@
             "time": "TBD",
             "homeTeam": "Benfica",
             "awayTeam": "Famalicao",
-            "homeScore": null,
-            "awayScore": null,
-            "status": "rescheduled",
+            "homeScore": 4,
+            "awayScore": 0,
+            "status": "completed",
             "dataSource": "espn",
             "id": "401885386",
             "sourceAgreement": false,
             "timeConfirmed": false,
-            "kickoffUtc": "2026-11-30T20:15Z",
-            "espnEventId": "401885386"
+            "kickoffUtc": "2026-11-30T20:15Z"
           }
         ]
       },
@@ -17145,13 +17140,13 @@
   },
   "predictionIds": {},
   "leagueUpdatedAt": {
-    "premier-league": "2026-11-30T11:54:45.233Z",
-    "la-liga": "2026-11-30T02:23:03.099Z",
-    "bundesliga": "2026-11-30T11:54:45.233Z",
-    "serie-a": "2026-11-30T02:23:03.099Z",
-    "liga-portugal": "2026-11-30T02:23:03.099Z",
-    "ligue-1": "2026-11-30T11:54:45.233Z",
-    "eredivisie": "2026-11-30T11:54:45.233Z",
+    "premier-league": "2026-12-01T00:29:56.973Z",
+    "la-liga": "2026-12-01T00:29:56.973Z",
+    "bundesliga": "2026-12-01T00:29:56.973Z",
+    "serie-a": "2026-12-01T00:29:56.973Z",
+    "liga-portugal": "2026-12-01T00:29:56.973Z",
+    "ligue-1": "2026-12-01T00:29:56.973Z",
+    "eredivisie": "2026-12-01T00:29:56.973Z",
     "brasileirao-serie-a": "2026-09-09T11:26:01-03:00"
   },
   "manualFixtures": {
