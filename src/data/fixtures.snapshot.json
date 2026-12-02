@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-01T16:28:34.336Z",
+  "generatedAt": "2026-12-02T14:00:50.994Z",
   "siteTimezone": "America/Fortaleza",
   "displayTimezonePolicy": "league-local",
   "leagues": {
@@ -641,7 +641,8 @@
             "id": "401878749",
             "sourceAgreement": false,
             "timeConfirmed": true,
-            "kickoffUtc": "2026-12-03T20:00Z"
+            "kickoffUtc": "2026-12-03T20:00Z",
+            "espnEventId": "401878749"
           },
           {
             "round": 13,
@@ -729,9 +730,9 @@
             "time": "20:00",
             "homeTeam": "Coventry City",
             "awayTeam": "Ipswich Town",
-            "homeScore": null,
-            "awayScore": null,
-            "status": "rescheduled",
+            "homeScore": 2,
+            "awayScore": 0,
+            "status": "completed",
             "dataSource": "espn",
             "id": "401879221",
             "sourceAgreement": false,
@@ -5097,7 +5098,8 @@
             "id": "401882698",
             "sourceAgreement": false,
             "timeConfirmed": true,
-            "kickoffUtc": "2026-12-02T18:00Z"
+            "kickoffUtc": "2026-12-02T18:00Z",
+            "espnEventId": "401882698"
           },
           {
             "round": 23,
@@ -5127,7 +5129,8 @@
             "id": "401882700",
             "sourceAgreement": false,
             "timeConfirmed": true,
-            "kickoffUtc": "2026-12-02T20:30Z"
+            "kickoffUtc": "2026-12-02T20:30Z",
+            "espnEventId": "401882700"
           }
         ]
       },
@@ -5598,146 +5601,6 @@
       }
     ],
     "bundesliga": [
-      {
-        "round": 8,
-        "games": [
-          {
-            "round": 8,
-            "date": "2026-10-30",
-            "time": "20:30",
-            "homeTeam": "SV Elversberg",
-            "awayTeam": "Mainz",
-            "homeScore": 4,
-            "awayScore": 1,
-            "status": "completed",
-            "dataSource": "espn",
-            "id": "401884746",
-            "sourceAgreement": true,
-            "timeConfirmed": true,
-            "kickoffUtc": "2026-10-30T19:30Z"
-          },
-          {
-            "round": 8,
-            "date": "2026-10-31",
-            "time": "15:30",
-            "homeTeam": "Borussia Mönchengladbach",
-            "awayTeam": "SC Paderborn 07",
-            "homeScore": 0,
-            "awayScore": 0,
-            "status": "completed",
-            "dataSource": "espn",
-            "id": "401884749",
-            "sourceAgreement": true,
-            "timeConfirmed": true,
-            "kickoffUtc": "2026-10-31T14:30Z"
-          },
-          {
-            "round": 8,
-            "date": "2026-10-31",
-            "time": "TBD",
-            "homeTeam": "Schalke 04",
-            "awayTeam": "RB Leipzig",
-            "homeScore": 0,
-            "awayScore": 2,
-            "status": "completed",
-            "dataSource": "espn",
-            "id": "401884747",
-            "sourceAgreement": false,
-            "timeConfirmed": false,
-            "kickoffUtc": "2026-10-31T14:30Z"
-          },
-          {
-            "round": 8,
-            "date": "2026-10-31",
-            "time": "TBD",
-            "homeTeam": "Augsburg",
-            "awayTeam": "SC Freiburg",
-            "homeScore": 1,
-            "awayScore": 2,
-            "status": "completed",
-            "dataSource": "espn",
-            "id": "401884751",
-            "sourceAgreement": false,
-            "timeConfirmed": false,
-            "kickoffUtc": "2026-10-31T14:30Z"
-          },
-          {
-            "round": 8,
-            "date": "2026-10-31",
-            "time": "TBD",
-            "homeTeam": "Werder Bremen",
-            "awayTeam": "TSG Hoffenheim",
-            "homeScore": 2,
-            "awayScore": 0,
-            "status": "completed",
-            "dataSource": "espn",
-            "id": "401884748",
-            "sourceAgreement": false,
-            "timeConfirmed": false,
-            "kickoffUtc": "2026-10-31T14:30Z"
-          },
-          {
-            "round": 8,
-            "date": "2026-10-31",
-            "time": "TBD",
-            "homeTeam": "Bayer Leverkusen",
-            "awayTeam": "VfB Stuttgart",
-            "homeScore": 2,
-            "awayScore": 4,
-            "status": "completed",
-            "dataSource": "espn",
-            "id": "401884753",
-            "sourceAgreement": false,
-            "timeConfirmed": false,
-            "kickoffUtc": "2026-10-31T14:30Z"
-          },
-          {
-            "round": 8,
-            "date": "2026-10-31",
-            "time": "18:30",
-            "homeTeam": "Bayern Munich",
-            "awayTeam": "Borussia Dortmund",
-            "homeScore": 2,
-            "awayScore": 2,
-            "status": "completed",
-            "dataSource": "espn",
-            "id": "401884754",
-            "sourceAgreement": true,
-            "timeConfirmed": true,
-            "kickoffUtc": "2026-10-31T17:30Z"
-          },
-          {
-            "round": 8,
-            "date": "2026-11-01",
-            "time": "15:30",
-            "homeTeam": "1. FC Union Berlin",
-            "awayTeam": "Cologne",
-            "homeScore": 1,
-            "awayScore": 1,
-            "status": "completed",
-            "dataSource": "espn",
-            "id": "401884750",
-            "sourceAgreement": true,
-            "timeConfirmed": true,
-            "kickoffUtc": "2026-11-01T14:30Z"
-          },
-          {
-            "round": 8,
-            "date": "2026-11-01",
-            "time": "17:30",
-            "homeTeam": "Eintracht Frankfurt",
-            "awayTeam": "Hamburg SV",
-            "homeScore": 3,
-            "awayScore": 1,
-            "status": "completed",
-            "dataSource": "espn",
-            "id": "401884752",
-            "sourceAgreement": true,
-            "timeConfirmed": true,
-            "kickoffUtc": "2026-11-01T16:30Z"
-          }
-        ]
-      },
       {
         "round": 9,
         "games": [
@@ -14542,146 +14405,6 @@
     ],
     "eredivisie": [
       {
-        "round": 11,
-        "games": [
-          {
-            "round": 11,
-            "date": "2026-10-31",
-            "time": "16:30",
-            "homeTeam": "Feyenoord Rotterdam",
-            "awayTeam": "Fortuna Sittard",
-            "homeScore": 1,
-            "awayScore": 1,
-            "status": "completed",
-            "dataSource": "espn",
-            "id": "401875565",
-            "sourceAgreement": true,
-            "timeConfirmed": true,
-            "kickoffUtc": "2026-10-31T15:30Z"
-          },
-          {
-            "round": 11,
-            "date": "2026-10-31",
-            "time": "18:45",
-            "homeTeam": "Heerenveen",
-            "awayTeam": "NEC Nijmegen",
-            "homeScore": 1,
-            "awayScore": 0,
-            "status": "completed",
-            "dataSource": "espn",
-            "id": "401875563",
-            "sourceAgreement": true,
-            "timeConfirmed": true,
-            "kickoffUtc": "2026-10-31T17:45Z"
-          },
-          {
-            "round": 11,
-            "date": "2026-10-31",
-            "time": "TBD",
-            "homeTeam": "PSV Eindhoven",
-            "awayTeam": "Willem II",
-            "homeScore": 7,
-            "awayScore": 0,
-            "status": "completed",
-            "dataSource": "espn",
-            "id": "401875564",
-            "sourceAgreement": false,
-            "timeConfirmed": false,
-            "kickoffUtc": "2026-10-31T17:45Z"
-          },
-          {
-            "round": 11,
-            "date": "2026-10-31",
-            "time": "21:00",
-            "homeTeam": "SC Cambuur",
-            "awayTeam": "Go Ahead Eagles",
-            "homeScore": 4,
-            "awayScore": 0,
-            "status": "completed",
-            "dataSource": "espn",
-            "id": "401875561",
-            "sourceAgreement": true,
-            "timeConfirmed": true,
-            "kickoffUtc": "2026-10-31T20:00Z"
-          },
-          {
-            "round": 11,
-            "date": "2026-10-31",
-            "time": "TBD",
-            "homeTeam": "Ajax Amsterdam",
-            "awayTeam": "AZ Alkmaar",
-            "homeScore": 1,
-            "awayScore": 0,
-            "status": "completed",
-            "dataSource": "espn",
-            "id": "401875562",
-            "sourceAgreement": false,
-            "timeConfirmed": false,
-            "kickoffUtc": "2026-10-31T20:00Z"
-          },
-          {
-            "round": 11,
-            "date": "2026-11-01",
-            "time": "12:15",
-            "homeTeam": "PEC Zwolle",
-            "awayTeam": "ADO Den Haag",
-            "homeScore": 1,
-            "awayScore": 0,
-            "status": "completed",
-            "dataSource": "espn",
-            "id": "401875560",
-            "sourceAgreement": true,
-            "timeConfirmed": true,
-            "kickoffUtc": "2026-11-01T11:15Z"
-          },
-          {
-            "round": 11,
-            "date": "2026-11-01",
-            "time": "14:30",
-            "homeTeam": "Telstar",
-            "awayTeam": "Utrecht",
-            "homeScore": 4,
-            "awayScore": 2,
-            "status": "completed",
-            "dataSource": "espn",
-            "id": "401875558",
-            "sourceAgreement": true,
-            "timeConfirmed": true,
-            "kickoffUtc": "2026-11-01T13:30Z"
-          },
-          {
-            "round": 11,
-            "date": "2026-11-01",
-            "time": "TBD",
-            "homeTeam": "Excelsior",
-            "awayTeam": "Twente",
-            "homeScore": 0,
-            "awayScore": 9,
-            "status": "completed",
-            "dataSource": "espn",
-            "id": "401875559",
-            "sourceAgreement": false,
-            "timeConfirmed": false,
-            "kickoffUtc": "2026-11-01T13:30Z"
-          },
-          {
-            "round": 11,
-            "date": "2026-11-01",
-            "time": "16:45",
-            "homeTeam": "Groningen",
-            "awayTeam": "Sparta Rotterdam",
-            "homeScore": 2,
-            "awayScore": 3,
-            "status": "completed",
-            "dataSource": "espn",
-            "id": "401875557",
-            "sourceAgreement": true,
-            "timeConfirmed": true,
-            "kickoffUtc": "2026-11-01T15:45Z"
-          }
-        ]
-      },
-      {
         "round": 12,
         "games": [
           {
@@ -17151,11 +16874,11 @@
   "leagueUpdatedAt": {
     "premier-league": "2026-12-01T00:29:56.973Z",
     "la-liga": "2026-12-01T16:28:34.336Z",
-    "bundesliga": "2026-12-01T16:28:34.336Z",
-    "serie-a": "2026-12-01T16:28:34.336Z",
-    "liga-portugal": "2026-12-01T16:28:34.336Z",
-    "ligue-1": "2026-12-01T16:28:34.336Z",
-    "eredivisie": "2026-12-01T16:28:34.336Z",
+    "bundesliga": "2026-12-02T14:00:50.994Z",
+    "serie-a": "2026-12-02T14:00:50.994Z",
+    "liga-portugal": "2026-12-02T14:00:50.994Z",
+    "ligue-1": "2026-12-02T14:00:50.994Z",
+    "eredivisie": "2026-12-02T14:00:50.994Z",
     "brasileirao-serie-a": "2026-09-09T11:26:01-03:00"
   },
   "manualFixtures": {
