@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-04T08:57:14.578Z",
+  "generatedAt": "2026-12-05T00:09:58.525Z",
   "siteTimezone": "America/Fortaleza",
   "displayTimezonePolicy": "league-local",
   "leagues": {
@@ -641,7 +641,8 @@
             "id": "401879209",
             "sourceAgreement": false,
             "timeConfirmed": true,
-            "kickoffUtc": "2026-12-06T16:30Z"
+            "kickoffUtc": "2026-12-06T16:30Z",
+            "espnEventId": "401879209"
           },
           {
             "round": 14,
@@ -656,7 +657,8 @@
             "id": "401879210",
             "sourceAgreement": false,
             "timeConfirmed": false,
-            "kickoffUtc": "2026-12-05T15:00Z"
+            "kickoffUtc": "2026-12-05T15:00Z",
+            "espnEventId": "401879210"
           },
           {
             "round": 14,
@@ -671,7 +673,8 @@
             "id": "401879211",
             "sourceAgreement": false,
             "timeConfirmed": false,
-            "kickoffUtc": "2026-12-05T15:00Z"
+            "kickoffUtc": "2026-12-05T15:00Z",
+            "espnEventId": "401879211"
           },
           {
             "round": 14,
@@ -686,7 +689,8 @@
             "id": "401878748",
             "sourceAgreement": false,
             "timeConfirmed": true,
-            "kickoffUtc": "2026-12-06T14:00Z"
+            "kickoffUtc": "2026-12-06T14:00Z",
+            "espnEventId": "401878748"
           },
           {
             "round": 14,
@@ -701,7 +705,8 @@
             "id": "401879213",
             "sourceAgreement": false,
             "timeConfirmed": false,
-            "kickoffUtc": "2026-12-05T12:30Z"
+            "kickoffUtc": "2026-12-05T12:30Z",
+            "espnEventId": "401879213"
           },
           {
             "round": 14,
@@ -716,7 +721,8 @@
             "id": "401879214",
             "sourceAgreement": false,
             "timeConfirmed": false,
-            "kickoffUtc": "2026-12-05T20:00Z"
+            "kickoffUtc": "2026-12-05T20:00Z",
+            "espnEventId": "401879214"
           },
           {
             "round": 14,
@@ -731,7 +737,8 @@
             "id": "401879216",
             "sourceAgreement": false,
             "timeConfirmed": false,
-            "kickoffUtc": "2026-12-05T15:00Z"
+            "kickoffUtc": "2026-12-05T15:00Z",
+            "espnEventId": "401879216"
           },
           {
             "round": 14,
@@ -746,7 +753,8 @@
             "id": "401879215",
             "sourceAgreement": false,
             "timeConfirmed": false,
-            "kickoffUtc": "2026-12-05T15:00Z"
+            "kickoffUtc": "2026-12-05T15:00Z",
+            "espnEventId": "401879215"
           },
           {
             "round": 14,
@@ -761,7 +769,8 @@
             "id": "401878747",
             "sourceAgreement": false,
             "timeConfirmed": false,
-            "kickoffUtc": "2026-12-05T17:30Z"
+            "kickoffUtc": "2026-12-05T17:30Z",
+            "espnEventId": "401878747"
           },
           {
             "round": 14,
@@ -776,7 +785,8 @@
             "id": "401879212",
             "sourceAgreement": false,
             "timeConfirmed": true,
-            "kickoffUtc": "2026-12-06T14:00Z"
+            "kickoffUtc": "2026-12-06T14:00Z",
+            "espnEventId": "401879212"
           }
         ]
       },
@@ -3588,7 +3598,8 @@
             "id": "401882781",
             "sourceAgreement": false,
             "timeConfirmed": false,
-            "kickoffUtc": "2026-12-06T13:00Z"
+            "kickoffUtc": "2026-12-06T13:00Z",
+            "espnEventId": "401882781"
           },
           {
             "round": 15,
@@ -3611,9 +3622,9 @@
             "time": "21:00",
             "homeTeam": "Alavés",
             "awayTeam": "Espanyol",
-            "homeScore": null,
-            "awayScore": null,
-            "status": "rescheduled",
+            "homeScore": 2,
+            "awayScore": 2,
+            "status": "completed",
             "dataSource": "espn",
             "id": "401882786",
             "sourceAgreement": false,
@@ -3634,7 +3645,8 @@
             "id": "401882784",
             "sourceAgreement": false,
             "timeConfirmed": false,
-            "kickoffUtc": "2026-12-06T20:00Z"
+            "kickoffUtc": "2026-12-06T20:00Z",
+            "espnEventId": "401882784"
           },
           {
             "round": 15,
@@ -3681,7 +3693,8 @@
             "id": "401882782",
             "sourceAgreement": false,
             "timeConfirmed": false,
-            "kickoffUtc": "2026-12-06T17:30Z"
+            "kickoffUtc": "2026-12-06T17:30Z",
+            "espnEventId": "401882782"
           },
           {
             "round": 15,
@@ -3696,7 +3709,8 @@
             "id": "401882785",
             "sourceAgreement": false,
             "timeConfirmed": false,
-            "kickoffUtc": "2026-12-06T15:15Z"
+            "kickoffUtc": "2026-12-06T15:15Z",
+            "espnEventId": "401882785"
           },
           {
             "round": 15,
@@ -5891,7 +5905,8 @@
             "id": "401884711",
             "sourceAgreement": false,
             "timeConfirmed": true,
-            "kickoffUtc": "2026-12-06T14:30Z"
+            "kickoffUtc": "2026-12-06T14:30Z",
+            "espnEventId": "401884711"
           },
           {
             "round": 12,
@@ -5954,7 +5969,8 @@
             "id": "401884710",
             "sourceAgreement": false,
             "timeConfirmed": true,
-            "kickoffUtc": "2026-12-06T16:30Z"
+            "kickoffUtc": "2026-12-06T16:30Z",
+            "espnEventId": "401884710"
           },
           {
             "round": 12,
@@ -5978,9 +5994,9 @@
             "time": "20:30",
             "homeTeam": "Bayern Munich",
             "awayTeam": "SC Paderborn 07",
-            "homeScore": null,
-            "awayScore": null,
-            "status": "rescheduled",
+            "homeScore": 1,
+            "awayScore": 0,
+            "status": "completed",
             "dataSource": "espn",
             "id": "401884718",
             "sourceAgreement": false,
@@ -8169,7 +8185,8 @@
             "id": "401875017",
             "sourceAgreement": false,
             "timeConfirmed": false,
-            "kickoffUtc": "2026-12-06T11:30Z"
+            "kickoffUtc": "2026-12-06T11:30Z",
+            "espnEventId": "401875017"
           },
           {
             "round": 14,
@@ -8184,7 +8201,8 @@
             "id": "401875006",
             "sourceAgreement": false,
             "timeConfirmed": false,
-            "kickoffUtc": "2026-12-06T17:00Z"
+            "kickoffUtc": "2026-12-06T17:00Z",
+            "espnEventId": "401875006"
           },
           {
             "round": 14,
@@ -8208,9 +8226,9 @@
             "time": "20:45",
             "homeTeam": "Bologna",
             "awayTeam": "AS Roma",
-            "homeScore": null,
-            "awayScore": null,
-            "status": "rescheduled",
+            "homeScore": 1,
+            "awayScore": 0,
+            "status": "completed",
             "dataSource": "espn",
             "id": "401874984",
             "sourceAgreement": false,
@@ -8246,7 +8264,8 @@
             "id": "401875029",
             "sourceAgreement": false,
             "timeConfirmed": false,
-            "kickoffUtc": "2026-12-06T14:00Z"
+            "kickoffUtc": "2026-12-06T14:00Z",
+            "espnEventId": "401875029"
           },
           {
             "round": 14,
@@ -8261,7 +8280,8 @@
             "id": "401874995",
             "sourceAgreement": false,
             "timeConfirmed": false,
-            "kickoffUtc": "2026-12-06T19:45Z"
+            "kickoffUtc": "2026-12-06T19:45Z",
+            "espnEventId": "401874995"
           },
           {
             "round": 14,
@@ -10463,9 +10483,9 @@
             "time": "20:15",
             "homeTeam": "Sporting CP",
             "awayTeam": "Maritimo",
-            "homeScore": null,
-            "awayScore": null,
-            "status": "rescheduled",
+            "homeScore": 3,
+            "awayScore": 2,
+            "status": "completed",
             "dataSource": "espn",
             "id": "401885376",
             "sourceAgreement": false,
@@ -10486,7 +10506,8 @@
             "id": "401885383",
             "sourceAgreement": false,
             "timeConfirmed": false,
-            "kickoffUtc": "2026-12-06T15:30Z"
+            "kickoffUtc": "2026-12-06T15:30Z",
+            "espnEventId": "401885383"
           },
           {
             "round": 13,
@@ -10548,7 +10569,8 @@
             "id": "401885381",
             "sourceAgreement": false,
             "timeConfirmed": false,
-            "kickoffUtc": "2026-12-06T18:00Z"
+            "kickoffUtc": "2026-12-06T18:00Z",
+            "espnEventId": "401885381"
           },
           {
             "round": 13,
@@ -10563,7 +10585,8 @@
             "id": "401885378",
             "sourceAgreement": false,
             "timeConfirmed": false,
-            "kickoffUtc": "2026-12-06T15:30Z"
+            "kickoffUtc": "2026-12-06T15:30Z",
+            "espnEventId": "401885378"
           },
           {
             "round": 13,
@@ -10594,7 +10617,8 @@
             "id": "401885380",
             "sourceAgreement": false,
             "timeConfirmed": false,
-            "kickoffUtc": "2026-12-06T20:30Z"
+            "kickoffUtc": "2026-12-06T20:30Z",
+            "espnEventId": "401885380"
           }
         ]
       },
@@ -12576,7 +12600,8 @@
             "id": "401876377",
             "sourceAgreement": false,
             "timeConfirmed": true,
-            "kickoffUtc": "2026-12-06T14:00Z"
+            "kickoffUtc": "2026-12-06T14:00Z",
+            "espnEventId": "401876377"
           },
           {
             "round": 13,
@@ -12639,7 +12664,8 @@
             "id": "401876383",
             "sourceAgreement": false,
             "timeConfirmed": true,
-            "kickoffUtc": "2026-12-06T19:45Z"
+            "kickoffUtc": "2026-12-06T19:45Z",
+            "espnEventId": "401876383"
           },
           {
             "round": 13,
@@ -12654,7 +12680,8 @@
             "id": "401876380",
             "sourceAgreement": false,
             "timeConfirmed": true,
-            "kickoffUtc": "2026-12-06T16:15Z"
+            "kickoffUtc": "2026-12-06T16:15Z",
+            "espnEventId": "401876380"
           },
           {
             "round": 13,
@@ -12662,9 +12689,9 @@
             "time": "20:45",
             "homeTeam": "Toulouse",
             "awayTeam": "Paris Saint-Germain",
-            "homeScore": null,
-            "awayScore": null,
-            "status": "rescheduled",
+            "homeScore": 0,
+            "awayScore": 2,
+            "status": "completed",
             "dataSource": "espn",
             "id": "401876378",
             "sourceAgreement": false,
@@ -14397,9 +14424,9 @@
             "time": "20:00",
             "homeTeam": "Telstar",
             "awayTeam": "Groningen",
-            "homeScore": null,
-            "awayScore": null,
-            "status": "rescheduled",
+            "homeScore": 1,
+            "awayScore": 1,
+            "status": "completed",
             "dataSource": "espn",
             "id": "401875522",
             "sourceAgreement": true,
@@ -14484,7 +14511,8 @@
             "id": "401875524",
             "sourceAgreement": true,
             "timeConfirmed": true,
-            "kickoffUtc": "2026-12-06T11:15Z"
+            "kickoffUtc": "2026-12-06T11:15Z",
+            "espnEventId": "401875524"
           },
           {
             "round": 15,
@@ -14499,7 +14527,8 @@
             "id": "401875528",
             "sourceAgreement": true,
             "timeConfirmed": true,
-            "kickoffUtc": "2026-12-06T13:30Z"
+            "kickoffUtc": "2026-12-06T13:30Z",
+            "espnEventId": "401875528"
           },
           {
             "round": 15,
@@ -14514,7 +14543,8 @@
             "id": "401875525",
             "sourceAgreement": false,
             "timeConfirmed": false,
-            "kickoffUtc": "2026-12-06T13:30Z"
+            "kickoffUtc": "2026-12-06T13:30Z",
+            "espnEventId": "401875525"
           },
           {
             "round": 15,
@@ -14529,7 +14559,8 @@
             "id": "401875529",
             "sourceAgreement": true,
             "timeConfirmed": true,
-            "kickoffUtc": "2026-12-06T15:45Z"
+            "kickoffUtc": "2026-12-06T15:45Z",
+            "espnEventId": "401875529"
           }
         ]
       },
