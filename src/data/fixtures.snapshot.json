@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-06T03:31:18.238Z",
+  "generatedAt": "2026-12-06T12:26:39.333Z",
   "siteTimezone": "America/Fortaleza",
   "displayTimezonePolicy": "league-local",
   "leagues": {
@@ -8162,7 +8162,7 @@
             "awayTeam": "Torino",
             "homeScore": null,
             "awayScore": null,
-            "status": "scheduled",
+            "status": "in-progress",
             "dataSource": "espn",
             "id": "401875017",
             "sourceAgreement": false,
@@ -14472,7 +14472,7 @@
             "awayTeam": "SC Cambuur",
             "homeScore": null,
             "awayScore": null,
-            "status": "rescheduled",
+            "status": "in-progress",
             "dataSource": "espn",
             "id": "401875524",
             "sourceAgreement": true,
