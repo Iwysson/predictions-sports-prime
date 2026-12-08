@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-08T00:36:30.360Z",
+  "generatedAt": "2026-12-08T22:22:35.523Z",
   "siteTimezone": "America/Fortaleza",
   "displayTimezonePolicy": "league-local",
   "leagues": {
@@ -17144,12 +17144,12 @@
   },
   "predictionIds": {},
   "leagueUpdatedAt": {
-    "premier-league": "2026-12-08T00:36:30.360Z",
-    "la-liga": "2026-12-08T00:36:30.360Z",
-    "bundesliga": "2026-12-08T00:36:30.360Z",
-    "serie-a": "2026-12-08T00:36:30.360Z",
-    "liga-portugal": "2026-12-08T00:36:30.360Z",
-    "ligue-1": "2026-12-08T00:36:30.360Z",
+    "premier-league": "2026-12-08T22:22:35.523Z",
+    "la-liga": "2026-12-08T22:22:35.523Z",
+    "bundesliga": "2026-12-08T22:22:35.523Z",
+    "serie-a": "2026-12-08T22:22:35.523Z",
+    "liga-portugal": "2026-12-08T22:22:35.523Z",
+    "ligue-1": "2026-12-08T22:22:35.523Z",
     "eredivisie": "2026-12-05T22:46:09.775Z",
     "brasileirao-serie-a": "2026-09-09T11:26:01-03:00"
   },
