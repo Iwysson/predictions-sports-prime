@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-19T17:12:44.508Z",
+  "generatedAt": "2026-12-19T20:15:23.484Z",
   "siteTimezone": "America/Fortaleza",
   "displayTimezonePolicy": "league-local",
   "leagues": {
@@ -641,8 +641,7 @@
             "id": "401878741",
             "sourceAgreement": false,
             "timeConfirmed": true,
-            "kickoffUtc": "2026-12-13T14:00Z",
-            "espnEventId": "401878741"
+            "kickoffUtc": "2026-12-13T14:00Z"
           },
           {
             "round": 15,
@@ -657,8 +656,7 @@
             "id": "401879207",
             "sourceAgreement": false,
             "timeConfirmed": true,
-            "kickoffUtc": "2026-12-13T19:00Z",
-            "espnEventId": "401879207"
+            "kickoffUtc": "2026-12-13T19:00Z"
           },
           {
             "round": 15,
@@ -666,15 +664,14 @@
             "time": "20:00",
             "homeTeam": "Hull City",
             "awayTeam": "Tottenham Hotspur",
-            "homeScore": null,
-            "awayScore": null,
-            "status": "rescheduled",
+            "homeScore": 2,
+            "awayScore": 0,
+            "status": "completed",
             "dataSource": "espn",
             "id": "401879205",
             "sourceAgreement": false,
             "timeConfirmed": true,
-            "kickoffUtc": "2026-12-14T20:00Z",
-            "espnEventId": "401879205"
+            "kickoffUtc": "2026-12-14T20:00Z"
           },
           {
             "round": 15,
@@ -689,8 +686,7 @@
             "id": "401878745",
             "sourceAgreement": false,
             "timeConfirmed": true,
-            "kickoffUtc": "2026-12-13T14:00Z",
-            "espnEventId": "401878745"
+            "kickoffUtc": "2026-12-13T14:00Z"
           },
           {
             "round": 15,
@@ -705,8 +701,7 @@
             "id": "401878744",
             "sourceAgreement": false,
             "timeConfirmed": false,
-            "kickoffUtc": "2026-12-12T15:00Z",
-            "espnEventId": "401878744"
+            "kickoffUtc": "2026-12-12T15:00Z"
           },
           {
             "round": 15,
@@ -721,8 +716,7 @@
             "id": "401879208",
             "sourceAgreement": false,
             "timeConfirmed": true,
-            "kickoffUtc": "2026-12-13T16:30Z",
-            "espnEventId": "401879208"
+            "kickoffUtc": "2026-12-13T16:30Z"
           },
           {
             "round": 15,
@@ -737,8 +731,7 @@
             "id": "401878746",
             "sourceAgreement": false,
             "timeConfirmed": true,
-            "kickoffUtc": "2026-12-13T14:00Z",
-            "espnEventId": "401878746"
+            "kickoffUtc": "2026-12-13T14:00Z"
           },
           {
             "round": 15,
@@ -753,8 +746,7 @@
             "id": "401878742",
             "sourceAgreement": false,
             "timeConfirmed": false,
-            "kickoffUtc": "2026-12-12T17:30Z",
-            "espnEventId": "401878742"
+            "kickoffUtc": "2026-12-12T17:30Z"
           },
           {
             "round": 15,
@@ -769,8 +761,7 @@
             "id": "401878743",
             "sourceAgreement": false,
             "timeConfirmed": false,
-            "kickoffUtc": "2026-12-12T15:00Z",
-            "espnEventId": "401878743"
+            "kickoffUtc": "2026-12-12T15:00Z"
           },
           {
             "round": 15,
@@ -785,8 +776,7 @@
             "id": "401879206",
             "sourceAgreement": false,
             "timeConfirmed": false,
-            "kickoffUtc": "2026-12-12T15:00Z",
-            "espnEventId": "401879206"
+            "kickoffUtc": "2026-12-12T15:00Z"
           }
         ]
       },
@@ -806,8 +796,7 @@
             "id": "401879201",
             "sourceAgreement": true,
             "timeConfirmed": true,
-            "kickoffUtc": "2026-12-19T15:00Z",
-            "espnEventId": "401879201"
+            "kickoffUtc": "2026-12-19T15:00Z"
           },
           {
             "round": 16,
@@ -822,8 +811,7 @@
             "id": "401878739",
             "sourceAgreement": false,
             "timeConfirmed": true,
-            "kickoffUtc": "2026-12-20T14:00Z",
-            "espnEventId": "401878739"
+            "kickoffUtc": "2026-12-20T14:00Z"
           },
           {
             "round": 16,
@@ -838,8 +826,7 @@
             "id": "401879198",
             "sourceAgreement": false,
             "timeConfirmed": true,
-            "kickoffUtc": "2026-12-20T14:00Z",
-            "espnEventId": "401879198"
+            "kickoffUtc": "2026-12-20T14:00Z"
           },
           {
             "round": 16,
@@ -854,8 +841,7 @@
             "id": "401879203",
             "sourceAgreement": false,
             "timeConfirmed": false,
-            "kickoffUtc": "2026-12-19T12:30Z",
-            "espnEventId": "401879203"
+            "kickoffUtc": "2026-12-19T12:30Z"
           },
           {
             "round": 16,
@@ -870,8 +856,7 @@
             "id": "401879199",
             "sourceAgreement": false,
             "timeConfirmed": false,
-            "kickoffUtc": "2026-12-19T15:00Z",
-            "espnEventId": "401879199"
+            "kickoffUtc": "2026-12-19T15:00Z"
           },
           {
             "round": 16,
@@ -886,8 +871,7 @@
             "id": "401878738",
             "sourceAgreement": false,
             "timeConfirmed": true,
-            "kickoffUtc": "2026-12-20T14:00Z",
-            "espnEventId": "401878738"
+            "kickoffUtc": "2026-12-20T14:00Z"
           },
           {
             "round": 16,
@@ -902,8 +886,7 @@
             "id": "401878740",
             "sourceAgreement": false,
             "timeConfirmed": false,
-            "kickoffUtc": "2026-12-19T15:00Z",
-            "espnEventId": "401878740"
+            "kickoffUtc": "2026-12-19T15:00Z"
           },
           {
             "round": 16,
@@ -918,8 +901,7 @@
             "id": "401879204",
             "sourceAgreement": false,
             "timeConfirmed": true,
-            "kickoffUtc": "2026-12-20T16:30Z",
-            "espnEventId": "401879204"
+            "kickoffUtc": "2026-12-20T16:30Z"
           },
           {
             "round": 16,
@@ -927,15 +909,14 @@
             "time": "TBD",
             "homeTeam": "Liverpool",
             "awayTeam": "Tottenham Hotspur",
-            "homeScore": null,
-            "awayScore": null,
-            "status": "scheduled",
+            "homeScore": 2,
+            "awayScore": 1,
+            "status": "completed",
             "dataSource": "espn",
             "id": "401879200",
             "sourceAgreement": false,
             "timeConfirmed": false,
-            "kickoffUtc": "2026-12-19T17:30Z",
-            "espnEventId": "401879200"
+            "kickoffUtc": "2026-12-19T17:30Z"
           },
           {
             "round": 16,
@@ -2813,6 +2794,161 @@
             "kickoffUtc": "2027-03-03T20:00Z"
           }
         ]
+      },
+      {
+        "round": 29,
+        "games": [
+          {
+            "round": 29,
+            "date": "2027-03-13",
+            "time": "15:00",
+            "homeTeam": "Leeds United",
+            "awayTeam": "Brighton & Hove Albion",
+            "homeScore": null,
+            "awayScore": null,
+            "status": "scheduled",
+            "dataSource": "espn",
+            "id": "401879119",
+            "sourceAgreement": true,
+            "timeConfirmed": true,
+            "kickoffUtc": "2027-03-13T15:00Z"
+          },
+          {
+            "round": 29,
+            "date": "2027-03-13",
+            "time": "TBD",
+            "homeTeam": "Tottenham Hotspur",
+            "awayTeam": "Nottingham Forest",
+            "homeScore": null,
+            "awayScore": null,
+            "status": "scheduled",
+            "dataSource": "espn",
+            "id": "401879116",
+            "sourceAgreement": false,
+            "timeConfirmed": false,
+            "kickoffUtc": "2027-03-13T15:00Z"
+          },
+          {
+            "round": 29,
+            "date": "2027-03-13",
+            "time": "TBD",
+            "homeTeam": "Crystal Palace",
+            "awayTeam": "Fulham",
+            "homeScore": null,
+            "awayScore": null,
+            "status": "scheduled",
+            "dataSource": "espn",
+            "id": "401878691",
+            "sourceAgreement": false,
+            "timeConfirmed": false,
+            "kickoffUtc": "2027-03-13T15:00Z"
+          },
+          {
+            "round": 29,
+            "date": "2027-03-13",
+            "time": "TBD",
+            "homeTeam": "Liverpool",
+            "awayTeam": "Ipswich Town",
+            "homeScore": null,
+            "awayScore": null,
+            "status": "scheduled",
+            "dataSource": "espn",
+            "id": "401878690",
+            "sourceAgreement": false,
+            "timeConfirmed": false,
+            "kickoffUtc": "2027-03-13T15:00Z"
+          },
+          {
+            "round": 29,
+            "date": "2027-03-13",
+            "time": "TBD",
+            "homeTeam": "Coventry City",
+            "awayTeam": "Manchester City",
+            "homeScore": null,
+            "awayScore": null,
+            "status": "scheduled",
+            "dataSource": "espn",
+            "id": "401878692",
+            "sourceAgreement": false,
+            "timeConfirmed": false,
+            "kickoffUtc": "2027-03-13T15:00Z"
+          },
+          {
+            "round": 29,
+            "date": "2027-03-13",
+            "time": "TBD",
+            "homeTeam": "Bournemouth",
+            "awayTeam": "Newcastle United",
+            "homeScore": null,
+            "awayScore": null,
+            "status": "scheduled",
+            "dataSource": "espn",
+            "id": "401879121",
+            "sourceAgreement": false,
+            "timeConfirmed": false,
+            "kickoffUtc": "2027-03-13T15:00Z"
+          },
+          {
+            "round": 29,
+            "date": "2027-03-13",
+            "time": "TBD",
+            "homeTeam": "Chelsea",
+            "awayTeam": "Arsenal",
+            "homeScore": null,
+            "awayScore": null,
+            "status": "scheduled",
+            "dataSource": "espn",
+            "id": "401878693",
+            "sourceAgreement": false,
+            "timeConfirmed": false,
+            "kickoffUtc": "2027-03-13T15:00Z"
+          },
+          {
+            "round": 29,
+            "date": "2027-03-13",
+            "time": "TBD",
+            "homeTeam": "Aston Villa",
+            "awayTeam": "Hull City",
+            "homeScore": null,
+            "awayScore": null,
+            "status": "scheduled",
+            "dataSource": "espn",
+            "id": "401879120",
+            "sourceAgreement": false,
+            "timeConfirmed": false,
+            "kickoffUtc": "2027-03-13T15:00Z"
+          },
+          {
+            "round": 29,
+            "date": "2027-03-13",
+            "time": "TBD",
+            "homeTeam": "Manchester United",
+            "awayTeam": "Everton",
+            "homeScore": null,
+            "awayScore": null,
+            "status": "scheduled",
+            "dataSource": "espn",
+            "id": "401879118",
+            "sourceAgreement": false,
+            "timeConfirmed": false,
+            "kickoffUtc": "2027-03-13T15:00Z"
+          },
+          {
+            "round": 29,
+            "date": "2027-03-13",
+            "time": "TBD",
+            "homeTeam": "Sunderland",
+            "awayTeam": "Brentford",
+            "homeScore": null,
+            "awayScore": null,
+            "status": "scheduled",
+            "dataSource": "espn",
+            "id": "401879117",
+            "sourceAgreement": false,
+            "timeConfirmed": false,
+            "kickoffUtc": "2027-03-13T15:00Z"
+          }
+        ]
       }
     ],
     "la-liga": [
@@ -3829,9 +3965,9 @@
             "time": "18:30",
             "homeTeam": "Osasuna",
             "awayTeam": "Villarreal",
-            "homeScore": null,
-            "awayScore": null,
-            "status": "rescheduled",
+            "homeScore": 1,
+            "awayScore": 3,
+            "status": "completed",
             "dataSource": "espn",
             "id": "401882760",
             "sourceAgreement": false,
@@ -3847,7 +3983,7 @@
             "awayTeam": "Real Sociedad",
             "homeScore": null,
             "awayScore": null,
-            "status": "rescheduled",
+            "status": "in-progress",
             "dataSource": "espn",
             "id": "401882762",
             "sourceAgreement": false,
@@ -6049,8 +6185,7 @@
             "id": "401884693",
             "sourceAgreement": false,
             "timeConfirmed": true,
-            "kickoffUtc": "2026-12-20T18:30Z",
-            "espnEventId": "401884693"
+            "kickoffUtc": "2026-12-20T18:30Z"
           },
           {
             "round": 14,
@@ -6065,8 +6200,7 @@
             "id": "401884700",
             "sourceAgreement": false,
             "timeConfirmed": true,
-            "kickoffUtc": "2026-12-18T19:30Z",
-            "espnEventId": "401884700"
+            "kickoffUtc": "2026-12-18T19:30Z"
           },
           {
             "round": 14,
@@ -6081,8 +6215,7 @@
             "id": "401884692",
             "sourceAgreement": false,
             "timeConfirmed": false,
-            "kickoffUtc": "2026-12-19T14:30Z",
-            "espnEventId": "401884692"
+            "kickoffUtc": "2026-12-19T14:30Z"
           },
           {
             "round": 14,
@@ -6097,8 +6230,7 @@
             "id": "401884698",
             "sourceAgreement": false,
             "timeConfirmed": false,
-            "kickoffUtc": "2026-12-19T14:30Z",
-            "espnEventId": "401884698"
+            "kickoffUtc": "2026-12-19T14:30Z"
           },
           {
             "round": 14,
@@ -6113,8 +6245,7 @@
             "id": "401884697",
             "sourceAgreement": false,
             "timeConfirmed": true,
-            "kickoffUtc": "2026-12-20T14:30Z",
-            "espnEventId": "401884697"
+            "kickoffUtc": "2026-12-20T14:30Z"
           },
           {
             "round": 14,
@@ -6122,15 +6253,14 @@
             "time": "TBD",
             "homeTeam": "RB Leipzig",
             "awayTeam": "Borussia Dortmund",
-            "homeScore": null,
-            "awayScore": null,
-            "status": "scheduled",
+            "homeScore": 2,
+            "awayScore": 0,
+            "status": "completed",
             "dataSource": "espn",
             "id": "401884699",
             "sourceAgreement": false,
             "timeConfirmed": false,
-            "kickoffUtc": "2026-12-19T17:30Z",
-            "espnEventId": "401884699"
+            "kickoffUtc": "2026-12-19T17:30Z"
           },
           {
             "round": 14,
@@ -6145,8 +6275,7 @@
             "id": "401884695",
             "sourceAgreement": false,
             "timeConfirmed": false,
-            "kickoffUtc": "2026-12-19T14:30Z",
-            "espnEventId": "401884695"
+            "kickoffUtc": "2026-12-19T14:30Z"
           },
           {
             "round": 14,
@@ -6161,8 +6290,7 @@
             "id": "401884694",
             "sourceAgreement": false,
             "timeConfirmed": true,
-            "kickoffUtc": "2026-12-20T16:30Z",
-            "espnEventId": "401884694"
+            "kickoffUtc": "2026-12-20T16:30Z"
           },
           {
             "round": 14,
@@ -6177,8 +6305,7 @@
             "id": "401884696",
             "sourceAgreement": false,
             "timeConfirmed": false,
-            "kickoffUtc": "2026-12-19T14:30Z",
-            "espnEventId": "401884696"
+            "kickoffUtc": "2026-12-19T14:30Z"
           }
         ]
       },
@@ -6758,22 +6885,22 @@
             "id": "401884647",
             "sourceAgreement": false,
             "timeConfirmed": false,
-            "kickoffUtc": "2027-01-30T20:00Z"
+            "kickoffUtc": "2027-01-30T14:30Z"
           },
           {
             "round": 19,
-            "date": "2027-01-30",
-            "time": "TBD",
+            "date": "2027-01-29",
+            "time": "20:30",
             "homeTeam": "Augsburg",
             "awayTeam": "Eintracht Frankfurt",
             "homeScore": null,
             "awayScore": null,
-            "status": "scheduled",
+            "status": "rescheduled",
             "dataSource": "espn",
             "id": "401884651",
             "sourceAgreement": false,
-            "timeConfirmed": false,
-            "kickoffUtc": "2027-01-30T20:00Z"
+            "timeConfirmed": true,
+            "kickoffUtc": "2027-01-29T19:30Z"
           },
           {
             "round": 19,
@@ -6788,7 +6915,7 @@
             "id": "401884650",
             "sourceAgreement": false,
             "timeConfirmed": false,
-            "kickoffUtc": "2027-01-30T20:00Z"
+            "kickoffUtc": "2027-01-30T14:30Z"
           },
           {
             "round": 19,
@@ -6803,37 +6930,37 @@
             "id": "401884653",
             "sourceAgreement": false,
             "timeConfirmed": false,
-            "kickoffUtc": "2027-01-30T20:00Z"
+            "kickoffUtc": "2027-01-30T14:30Z"
           },
           {
             "round": 19,
-            "date": "2027-01-30",
-            "time": "TBD",
+            "date": "2027-01-31",
+            "time": "19:30",
             "homeTeam": "Cologne",
             "awayTeam": "VfB Stuttgart",
             "homeScore": null,
             "awayScore": null,
-            "status": "scheduled",
+            "status": "rescheduled",
             "dataSource": "espn",
             "id": "401884648",
             "sourceAgreement": false,
-            "timeConfirmed": false,
-            "kickoffUtc": "2027-01-30T20:00Z"
+            "timeConfirmed": true,
+            "kickoffUtc": "2027-01-31T18:30Z"
           },
           {
             "round": 19,
-            "date": "2027-01-30",
-            "time": "TBD",
+            "date": "2027-01-31",
+            "time": "15:30",
             "homeTeam": "1. FC Union Berlin",
             "awayTeam": "Bayer Leverkusen",
             "homeScore": null,
             "awayScore": null,
-            "status": "scheduled",
+            "status": "rescheduled",
             "dataSource": "espn",
             "id": "401884649",
             "sourceAgreement": false,
-            "timeConfirmed": false,
-            "kickoffUtc": "2027-01-30T20:00Z"
+            "timeConfirmed": true,
+            "kickoffUtc": "2027-01-31T14:30Z"
           },
           {
             "round": 19,
@@ -6848,22 +6975,22 @@
             "id": "401884652",
             "sourceAgreement": false,
             "timeConfirmed": false,
-            "kickoffUtc": "2027-01-30T20:00Z"
+            "kickoffUtc": "2027-01-30T14:30Z"
           },
           {
             "round": 19,
-            "date": "2027-01-30",
-            "time": "TBD",
+            "date": "2027-01-31",
+            "time": "17:30",
             "homeTeam": "Borussia Dortmund",
             "awayTeam": "TSG Hoffenheim",
             "homeScore": null,
             "awayScore": null,
-            "status": "scheduled",
+            "status": "rescheduled",
             "dataSource": "espn",
             "id": "401884654",
             "sourceAgreement": false,
-            "timeConfirmed": false,
-            "kickoffUtc": "2027-01-30T20:00Z"
+            "timeConfirmed": true,
+            "kickoffUtc": "2027-01-31T16:30Z"
           },
           {
             "round": 19,
@@ -6878,7 +7005,7 @@
             "id": "401884655",
             "sourceAgreement": false,
             "timeConfirmed": false,
-            "kickoffUtc": "2027-01-30T20:00Z"
+            "kickoffUtc": "2027-01-30T17:30Z"
           }
         ]
       },
@@ -6898,7 +7025,7 @@
             "id": "401884643",
             "sourceAgreement": false,
             "timeConfirmed": false,
-            "kickoffUtc": "2027-02-06T20:00Z"
+            "kickoffUtc": "2027-02-06T14:30Z"
           },
           {
             "round": 20,
@@ -6913,7 +7040,7 @@
             "id": "401884642",
             "sourceAgreement": false,
             "timeConfirmed": false,
-            "kickoffUtc": "2027-02-06T20:00Z"
+            "kickoffUtc": "2027-02-06T14:30Z"
           },
           {
             "round": 20,
@@ -6928,7 +7055,7 @@
             "id": "401884639",
             "sourceAgreement": false,
             "timeConfirmed": false,
-            "kickoffUtc": "2027-02-06T20:00Z"
+            "kickoffUtc": "2027-02-06T14:30Z"
           },
           {
             "round": 20,
@@ -6943,7 +7070,7 @@
             "id": "401884641",
             "sourceAgreement": false,
             "timeConfirmed": false,
-            "kickoffUtc": "2027-02-06T20:00Z"
+            "kickoffUtc": "2027-02-06T17:30Z"
           },
           {
             "round": 20,
@@ -6958,22 +7085,22 @@
             "id": "401884644",
             "sourceAgreement": false,
             "timeConfirmed": false,
-            "kickoffUtc": "2027-02-06T20:00Z"
+            "kickoffUtc": "2027-02-06T14:30Z"
           },
           {
             "round": 20,
-            "date": "2027-02-06",
-            "time": "TBD",
+            "date": "2027-02-05",
+            "time": "20:30",
             "homeTeam": "Werder Bremen",
             "awayTeam": "Cologne",
             "homeScore": null,
             "awayScore": null,
-            "status": "scheduled",
+            "status": "rescheduled",
             "dataSource": "espn",
             "id": "401884640",
             "sourceAgreement": false,
-            "timeConfirmed": false,
-            "kickoffUtc": "2027-02-06T20:00Z"
+            "timeConfirmed": true,
+            "kickoffUtc": "2027-02-05T19:30Z"
           },
           {
             "round": 20,
@@ -6988,37 +7115,37 @@
             "id": "401884645",
             "sourceAgreement": false,
             "timeConfirmed": false,
-            "kickoffUtc": "2027-02-06T20:00Z"
+            "kickoffUtc": "2027-02-06T14:30Z"
           },
           {
             "round": 20,
-            "date": "2027-02-06",
-            "time": "TBD",
+            "date": "2027-02-07",
+            "time": "15:30",
             "homeTeam": "Bayern Munich",
             "awayTeam": "SV Elversberg",
             "homeScore": null,
             "awayScore": null,
-            "status": "scheduled",
+            "status": "rescheduled",
             "dataSource": "espn",
             "id": "401884646",
             "sourceAgreement": false,
-            "timeConfirmed": false,
-            "kickoffUtc": "2027-02-06T20:00Z"
+            "timeConfirmed": true,
+            "kickoffUtc": "2027-02-07T14:30Z"
           },
           {
             "round": 20,
-            "date": "2027-02-06",
-            "time": "TBD",
+            "date": "2027-02-07",
+            "time": "17:30",
             "homeTeam": "SC Paderborn 07",
             "awayTeam": "Borussia Dortmund",
             "homeScore": null,
             "awayScore": null,
-            "status": "scheduled",
+            "status": "rescheduled",
             "dataSource": "espn",
             "id": "401884638",
             "sourceAgreement": false,
-            "timeConfirmed": false,
-            "kickoffUtc": "2027-02-06T20:00Z"
+            "timeConfirmed": true,
+            "kickoffUtc": "2027-02-07T16:30Z"
           }
         ]
       },
@@ -7038,7 +7165,7 @@
             "id": "401884630",
             "sourceAgreement": false,
             "timeConfirmed": false,
-            "kickoffUtc": "2027-02-13T20:00Z"
+            "kickoffUtc": "2027-02-13T17:30Z"
           },
           {
             "round": 21,
@@ -7053,7 +7180,7 @@
             "id": "401884632",
             "sourceAgreement": false,
             "timeConfirmed": false,
-            "kickoffUtc": "2027-02-13T20:00Z"
+            "kickoffUtc": "2027-02-13T14:30Z"
           },
           {
             "round": 21,
@@ -7068,22 +7195,22 @@
             "id": "401884631",
             "sourceAgreement": false,
             "timeConfirmed": false,
-            "kickoffUtc": "2027-02-13T20:00Z"
+            "kickoffUtc": "2027-02-13T14:30Z"
           },
           {
             "round": 21,
-            "date": "2027-02-13",
-            "time": "TBD",
+            "date": "2027-02-12",
+            "time": "20:30",
             "homeTeam": "SV Elversberg",
             "awayTeam": "Schalke 04",
             "homeScore": null,
             "awayScore": null,
-            "status": "scheduled",
+            "status": "rescheduled",
             "dataSource": "espn",
             "id": "401884629",
             "sourceAgreement": false,
-            "timeConfirmed": false,
-            "kickoffUtc": "2027-02-13T20:00Z"
+            "timeConfirmed": true,
+            "kickoffUtc": "2027-02-12T19:30Z"
           },
           {
             "round": 21,
@@ -7098,7 +7225,7 @@
             "id": "401884637",
             "sourceAgreement": false,
             "timeConfirmed": false,
-            "kickoffUtc": "2027-02-13T20:00Z"
+            "kickoffUtc": "2027-02-13T14:30Z"
           },
           {
             "round": 21,
@@ -7113,37 +7240,37 @@
             "id": "401884635",
             "sourceAgreement": false,
             "timeConfirmed": false,
-            "kickoffUtc": "2027-02-13T20:00Z"
+            "kickoffUtc": "2027-02-13T14:30Z"
           },
           {
             "round": 21,
-            "date": "2027-02-13",
-            "time": "TBD",
+            "date": "2027-02-14",
+            "time": "17:30",
             "homeTeam": "SC Freiburg",
             "awayTeam": "Eintracht Frankfurt",
             "homeScore": null,
             "awayScore": null,
-            "status": "scheduled",
+            "status": "rescheduled",
             "dataSource": "espn",
             "id": "401884634",
             "sourceAgreement": false,
-            "timeConfirmed": false,
-            "kickoffUtc": "2027-02-13T20:00Z"
+            "timeConfirmed": true,
+            "kickoffUtc": "2027-02-14T16:30Z"
           },
           {
             "round": 21,
-            "date": "2027-02-13",
-            "time": "TBD",
+            "date": "2027-02-14",
+            "time": "15:30",
             "homeTeam": "Augsburg",
             "awayTeam": "Werder Bremen",
             "homeScore": null,
             "awayScore": null,
-            "status": "scheduled",
+            "status": "rescheduled",
             "dataSource": "espn",
             "id": "401884633",
             "sourceAgreement": false,
-            "timeConfirmed": false,
-            "kickoffUtc": "2027-02-13T20:00Z"
+            "timeConfirmed": true,
+            "kickoffUtc": "2027-02-14T14:30Z"
           },
           {
             "round": 21,
@@ -7158,7 +7285,7 @@
             "id": "401884636",
             "sourceAgreement": false,
             "timeConfirmed": false,
-            "kickoffUtc": "2027-02-13T20:00Z"
+            "kickoffUtc": "2027-02-13T14:30Z"
           }
         ]
       },
@@ -7167,18 +7294,18 @@
         "games": [
           {
             "round": 22,
-            "date": "2027-02-20",
-            "time": "TBD",
+            "date": "2027-02-19",
+            "time": "20:30",
             "homeTeam": "Schalke 04",
             "awayTeam": "SC Freiburg",
             "homeScore": null,
             "awayScore": null,
-            "status": "scheduled",
+            "status": "rescheduled",
             "dataSource": "espn",
             "id": "401884621",
             "sourceAgreement": false,
-            "timeConfirmed": false,
-            "kickoffUtc": "2027-02-20T20:00Z"
+            "timeConfirmed": true,
+            "kickoffUtc": "2027-02-19T19:30Z"
           },
           {
             "round": 22,
@@ -7193,22 +7320,22 @@
             "id": "401884627",
             "sourceAgreement": false,
             "timeConfirmed": false,
-            "kickoffUtc": "2027-02-20T20:00Z"
+            "kickoffUtc": "2027-02-20T14:30Z"
           },
           {
             "round": 22,
-            "date": "2027-02-20",
-            "time": "TBD",
+            "date": "2027-02-21",
+            "time": "15:30",
             "homeTeam": "Borussia Mönchengladbach",
             "awayTeam": "Cologne",
             "homeScore": null,
             "awayScore": null,
-            "status": "scheduled",
+            "status": "rescheduled",
             "dataSource": "espn",
             "id": "401884624",
             "sourceAgreement": false,
-            "timeConfirmed": false,
-            "kickoffUtc": "2027-02-20T20:00Z"
+            "timeConfirmed": true,
+            "kickoffUtc": "2027-02-21T14:30Z"
           },
           {
             "round": 22,
@@ -7223,37 +7350,37 @@
             "id": "401884622",
             "sourceAgreement": false,
             "timeConfirmed": false,
-            "kickoffUtc": "2027-02-20T20:00Z"
+            "kickoffUtc": "2027-02-20T14:30Z"
           },
           {
             "round": 22,
-            "date": "2027-02-20",
-            "time": "TBD",
+            "date": "2027-02-21",
+            "time": "17:30",
             "homeTeam": "Hamburg SV",
             "awayTeam": "TSG Hoffenheim",
             "homeScore": null,
             "awayScore": null,
-            "status": "scheduled",
+            "status": "rescheduled",
             "dataSource": "espn",
             "id": "401884623",
             "sourceAgreement": false,
-            "timeConfirmed": false,
-            "kickoffUtc": "2027-02-20T20:00Z"
+            "timeConfirmed": true,
+            "kickoffUtc": "2027-02-21T16:30Z"
           },
           {
             "round": 22,
-            "date": "2027-02-20",
-            "time": "TBD",
+            "date": "2027-02-21",
+            "time": "19:30",
             "homeTeam": "Bayer Leverkusen",
             "awayTeam": "Mainz",
             "homeScore": null,
             "awayScore": null,
-            "status": "scheduled",
+            "status": "rescheduled",
             "dataSource": "espn",
             "id": "401884626",
             "sourceAgreement": false,
-            "timeConfirmed": false,
-            "kickoffUtc": "2027-02-20T20:00Z"
+            "timeConfirmed": true,
+            "kickoffUtc": "2027-02-21T18:30Z"
           },
           {
             "round": 22,
@@ -7268,7 +7395,7 @@
             "id": "401884625",
             "sourceAgreement": false,
             "timeConfirmed": false,
-            "kickoffUtc": "2027-02-20T20:00Z"
+            "kickoffUtc": "2027-02-20T17:30Z"
           },
           {
             "round": 22,
@@ -7283,7 +7410,7 @@
             "id": "401884628",
             "sourceAgreement": false,
             "timeConfirmed": false,
-            "kickoffUtc": "2027-02-20T20:00Z"
+            "kickoffUtc": "2027-02-20T14:30Z"
           },
           {
             "round": 22,
@@ -7298,7 +7425,7 @@
             "id": "401884620",
             "sourceAgreement": false,
             "timeConfirmed": false,
-            "kickoffUtc": "2027-02-20T20:00Z"
+            "kickoffUtc": "2027-02-20T14:30Z"
           }
         ]
       },
@@ -8503,9 +8630,9 @@
             "time": "18:00",
             "homeTeam": "AC Milan",
             "awayTeam": "Como",
-            "homeScore": null,
-            "awayScore": null,
-            "status": "in-progress",
+            "homeScore": 1,
+            "awayScore": 1,
+            "status": "completed",
             "dataSource": "espn",
             "id": "401875044",
             "sourceAgreement": false,
@@ -8537,7 +8664,7 @@
             "awayTeam": "Juventus",
             "homeScore": null,
             "awayScore": null,
-            "status": "scheduled",
+            "status": "in-progress",
             "dataSource": "espn",
             "id": "401874813",
             "sourceAgreement": false,
@@ -11020,9 +11147,9 @@
             "time": "18:00",
             "homeTeam": "Alverca",
             "awayTeam": "Gil Vicente",
-            "homeScore": null,
-            "awayScore": null,
-            "status": "rescheduled",
+            "homeScore": 0,
+            "awayScore": 1,
+            "status": "completed",
             "dataSource": "espn",
             "id": "401885366",
             "sourceAgreement": false,
@@ -15181,9 +15308,9 @@
             "time": "16:30",
             "homeTeam": "Excelsior",
             "awayTeam": "AZ Alkmaar",
-            "homeScore": null,
-            "awayScore": null,
-            "status": "in-progress",
+            "homeScore": 1,
+            "awayScore": 3,
+            "status": "completed",
             "dataSource": "espn",
             "id": "401875511",
             "sourceAgreement": true,
@@ -15197,9 +15324,9 @@
             "time": "18:45",
             "homeTeam": "Fortuna Sittard",
             "awayTeam": "Sparta Rotterdam",
-            "homeScore": null,
-            "awayScore": null,
-            "status": "scheduled",
+            "homeScore": 1,
+            "awayScore": 2,
+            "status": "completed",
             "dataSource": "espn",
             "id": "401875508",
             "sourceAgreement": true,
@@ -15215,7 +15342,7 @@
             "awayTeam": "Heerenveen",
             "homeScore": null,
             "awayScore": null,
-            "status": "scheduled",
+            "status": "in-progress",
             "dataSource": "espn",
             "id": "401875510",
             "sourceAgreement": true,
@@ -16933,12 +17060,12 @@
   },
   "predictionIds": {},
   "leagueUpdatedAt": {
-    "premier-league": "2026-12-09T06:50:36.495Z",
+    "premier-league": "2026-12-19T20:15:23.484Z",
     "la-liga": "2026-12-08T22:22:35.523Z",
-    "bundesliga": "2026-12-14T05:49:35.686Z",
+    "bundesliga": "2026-12-19T20:15:23.484Z",
     "serie-a": "2026-12-09T06:50:36.495Z",
     "liga-portugal": "2026-12-09T06:50:36.495Z",
-    "ligue-1": "2026-12-19T17:12:44.508Z",
+    "ligue-1": "2026-12-19T20:15:23.484Z",
     "eredivisie": "2026-12-05T22:46:09.775Z",
     "brasileirao-serie-a": "2026-09-09T11:26:01-03:00"
   },
