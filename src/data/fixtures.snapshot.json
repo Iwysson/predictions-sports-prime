@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-21T02:44:33.001Z",
+  "generatedAt": "2026-12-21T19:27:07.178Z",
   "siteTimezone": "America/Fortaleza",
   "displayTimezonePolicy": "league-local",
   "leagues": {
@@ -11660,7 +11660,7 @@
             "awayTeam": "Benfica",
             "homeScore": null,
             "awayScore": null,
-            "status": "rescheduled",
+            "status": "in-progress",
             "dataSource": "espn",
             "id": "401885360",
             "sourceAgreement": false,
@@ -18052,11 +18052,11 @@
   "leagueUpdatedAt": {
     "premier-league": "2026-12-20T20:44:58.408Z",
     "la-liga": "2026-12-08T22:22:35.523Z",
-    "bundesliga": "2026-12-21T02:44:33.001Z",
-    "serie-a": "2026-12-21T02:44:33.001Z",
+    "bundesliga": "2026-12-21T19:27:07.178Z",
+    "serie-a": "2026-12-21T19:27:07.178Z",
     "liga-portugal": "2026-12-09T06:50:36.495Z",
-    "ligue-1": "2026-12-21T02:44:33.001Z",
-    "eredivisie": "2026-12-21T02:44:33.001Z",
+    "ligue-1": "2026-12-21T19:27:07.178Z",
+    "eredivisie": "2026-12-21T19:27:07.178Z",
     "brasileirao-serie-a": "2026-09-09T11:26:01-03:00"
   },
   "manualFixtures": {
